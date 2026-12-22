@@ -4,7 +4,8 @@
 
 ## 今やっていること
 - CS50x（Week 5まで、C言語）
-- MIT Missing Semester（第6回まで）
+- MIT Missing Semester（第8回まで）
+- 競技プログラミングの鉄則（第2章まで）
 
 ## リポジトリ
 - [learning-log](https://github.com/aonori1018/learning-log)：学習の記録
